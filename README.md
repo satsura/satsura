@@ -136,7 +136,13 @@ Excerpts from ten recommendations received on [my LinkedIn profile](https://www.
 | [UpMatter Network](https://upmatter.net) | Private networking and desktop VPN product designed for users who want to run their own server. |
 | [Klang Player](https://github.com/satsura/klang-player) | Native macOS menu bar music player integrating an Emby library with network speakers. |
 | [Klang Drop](https://github.com/satsura/klang-drop) | Native Swift/macOS app for streaming local files to compatible UPnP/DLNA speakers. |
-| [EMO Server](https://github.com/satsura/emo-server) | Experimental AI integration for a desktop robot, combining speech recognition, language models and voice. |
+| [EMO Server](https://github.com/satsura/emo-server) | Experimental robotics and home-automation infrastructure; architecture reference for a speech and AI integration. The original AI/proxy implementation is not in the current public branch. |
+| [Coral Vision](https://github.com/satsura/coral-vision) | Python HTTP API for object detection and image classification on Google Coral Edge TPU. |
+| [EMO BLE Bridge](https://github.com/satsura/emo-ble) | Experimental local Bluetooth LE integration service, including connection management and health checks. |
+| [Grand Meyer SMM-9000](https://github.com/satsura/ha-smm-9000) | Home Assistant integration for local device zones and sensor data. |
+| [EMO Proxy Docker](https://github.com/satsura/emo-proxy-docker) | Experimental containerized local robotics integration and debugging environment. |
+| [ONE ARCANA website](https://github.com/satsura/onearcana-site) | Bilingual static product information, privacy and support site. |
+| [Personal App Websites](https://github.com/satsura/satsura.github.io) | Static GitHub Pages sites for personal apps including Ovela and TapPaw. |
 
 ## Technical skills
 
