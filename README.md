@@ -1,53 +1,118 @@
 # Valery Satsura
 
-**Senior Software Engineer & AI Product Builder | Former CTO**
+**Senior Software Engineer · Software Architect · AI Engineer · Former CTO**
 
-I build production software for startups and established businesses. I have 15+ years of engineering experience, from architecture and hands-on development to cloud infrastructure, launch and ongoing support.
+15+ years of experience building and operating production software for international clients. Hands-on across backend, frontend, mobile, AI, data engineering and cloud infrastructure, with experience leading engineering teams and taking products from first architecture to launch.
 
-I enjoy taking ownership of difficult technical problems: building a product from scratch, improving an existing codebase, integrating complex systems or making AI work reliably in production.
+**Available for remote engineering contracts** · English C1
 
-**Available for remote engineering contracts.**
+[LinkedIn](https://www.linkedin.com/in/valery-satsura/) · [Email](mailto:satsura@gmail.com) · [Telegram](https://t.me/vsatsura) · [Technical notes](https://www.valera.dev/en/blog)
 
-[LinkedIn](https://www.linkedin.com/in/valery-satsura/) · [Email](mailto:satsura@gmail.com) · [Telegram](https://t.me/vsatsura)
+## Professional summary
 
-## Selected product experience
+- **Production AI:** multi-agent LLM systems, hybrid RAG, evaluations, tenant isolation, model integrations and workflow automation.
+- **Software architecture:** distributed services, multi-tenant SaaS, high-volume APIs, event-driven processing, integrations and payments.
+- **Product engineering:** web, mobile and desktop applications, including greenfield development, migrations and existing-product takeovers.
+- **Cloud and reliability:** AWS and GCP, Kubernetes, infrastructure as code, disaster recovery, observability, performance and cost optimization.
+- **Technical leadership:** hands-on architecture and coding, engineering team leadership, product discovery, technical planning, code reviews and release ownership.
 
-| Product | My work |
+## Professional experience and projects
+
+My experience combines consulting, product development and leadership engagements, some of which overlapped. The projects below describe my individual contributions rather than company-wide achievements.
+
+### AI, data and automation
+
+| Project / role | Contribution |
 | --- | --- |
-| Pixifi | Built a business management platform for photographers and studios from scratch, including scheduling, invoicing and payments. |
-| [API Nation](https://apination.com) | Worked on an integration platform connecting business applications and automating data flows. |
-| [Xperiencify](https://xperiencify.com) | Former CTO of a course and learning platform. Worked on product engineering, billing and AWS infrastructure optimization. |
-| CHAOS AI | Built AI-powered location analytics and natural-language data exploration. |
-| Hubble Golf | Delivered a golf product end to end, including mobile and backend engineering. |
-| Coaching Genie | Built and maintained coaching platform features, including payment integrations and subscription workflows. |
+| **CHAOS Architects** — AI Engineer / Data & Software Architect | Built a configurable multi-agent location analytics assistant with LangGraph, LangChain and Gemini on Vertex AI. Implemented model evaluation, guardrails, token-cost tracking, geospatial reports and nine ingestion pipelines across five countries. |
+| **Tune** — Backend / Data Engineer / Software Architect | Built components of an enterprise AI suite with hybrid RAG, tenant-safe retrieval and multi-store backup/restore. Improved document processing, indexing, observability and multilingual voice; contributed to the React Native/Expo client. |
+| **Twenty Beauty** — Data Engineer | Built and maintained approximately 140 Airflow DAGs, integrating Amazon, Walmart, Shopify and about 36 supplier catalogs. Designed Bronze/Silver/Gold data layers; optimized large PostgreSQL/TimescaleDB workloads and improved affected queries by roughly 4×. Built an MCP server for KPI and Sheets queries. |
+| **Performance marketing platform** — Team & Tech Lead | Designed distributed backend services and administrative tools. Implemented ML-assisted conversion prediction, ranking, semantic search and LLM-assisted creative workflows. Led the team from requirements to production. |
+| **Enterprise customer communications platform** — Software Architect | Designed an AI-assisted support platform for SMS, voice, email and WhatsApp, including agent routing, retrieval, asynchronous workflows and a React Native client. |
+| **API Nation** — Integration Engineering | Worked on a real-estate and business integration platform, connecting applications and automating data flows. [Product](https://apination.com) |
+| **Splash Genie** — AI & Full Stack Engineering | Worked on AI-assisted product workflows, credit-based billing and retrieval/search integrations using LangChain and OpenSearch. |
 
-These are commercial products. Their source code is not published here.
+### SaaS, education, fintech and payments
 
-## What I work on
-
-- **AI engineering:** LLM applications, RAG, agents, tool calling, evaluation and observability.
-- **Product engineering:** SaaS, web and mobile apps, authentication, payments, multi-tenant systems and APIs.
-- **Cloud & DevOps:** AWS, infrastructure as code, CI/CD, monitoring and cost optimization.
-- **Product rescue:** technical audits, migrations, legacy codebases, security and production readiness.
-
-## Technology
-
-| Area | Stack |
+| Project / role | Contribution |
 | --- | --- |
-| Backend | Python, FastAPI, Django, Node.js, TypeScript, Go, PHP |
-| Frontend & mobile | React, Next.js, Vue, React Native, Flutter |
-| AI | OpenAI, Claude, Gemini, LangChain, LangGraph, RAG, MCP, evaluation |
-| Data | PostgreSQL, Redis, DynamoDB, vector search |
-| Cloud | AWS, Docker, Kubernetes, Terraform, GitHub Actions, OpenTelemetry |
+| **Xperiencify / Live Your Message** — Former CTO / Engineering Lead | Led architecture and hands-on delivery of a gamified learning SaaS. Built backend services, asynchronous workflows, payment integrations and product features; managed engineering delivery, release processes and production infrastructure. [Product](https://xperiencify.com) |
+| **Pixifi** — Full Stack Engineer / Product Builder | Built a business management platform for photographers and studios from scratch. Work included scheduling, timezone-aware workflows, invoicing, payments, image processing and cloud infrastructure. |
+| **Coaching Genie** — Full Stack Engineer | Delivered coaching SaaS features, AI-assisted workflows, real-time session synchronization, responsive interfaces and Stripe subscription/payment integrations. |
+| **Getquin** — Software Architect / Tech Lead | Worked on investment portfolio and financial-data services using Go, gRPC, Kafka and relational databases; translated financial requirements into architecture and delivery plans. |
+| **OLSPSystem** — Full Stack Engineer / DevOps | Built and supported affiliate-marketing backend services, commission workflows, reporting and payment integrations. Integrated Stripe, GoHighLevel and ClickDesigns and maintained cloud deployments. |
+| **International Drivers Association** — Full Stack Engineer | Built online application and document-processing workflows, including secure uploads, identity-related integrations, OCR, PDF generation and multilingual interfaces. |
+| **Enterprise self-service portal** (confidential client) — Full Stack Engineer | Developed a microservice-based web portal, backend APIs, asynchronous communication, Vue interfaces and container-based deployment workflows. |
+| **Coaching and training SaaS** — Backend Architect / Tech Lead | Designed role-based training workflows, data ingestion, background processing, APIs and caching. Planned releases and coordinated engineering delivery. |
+| **Copywriting SaaS** — Architect / Tech Lead | Scoped the initial MVP, designed and developed backend/application features and supported product iteration after launch. |
 
-## Public projects
+### Mobile, connected products and sports
 
-- [Klang Player](https://github.com/satsura/klang-player) · A macOS menu bar player integrating an Emby library with network speakers. Swift, network discovery and audio streaming.
-- [Klang Drop](https://github.com/satsura/klang-drop) · A small native macOS app that streams local music files to compatible UPnP/DLNA speakers.
-- [EMO Server](https://github.com/satsura/emo-server) · An experimental AI integration for a desktop robot, combining speech recognition, language models and voice.
+| Project / role | Contribution |
+| --- | --- |
+| **SportsID / CampID** — Software Architect / Engineering Lead | Worked on a multi-service sports technology platform, mobile and web functionality, backend APIs, cloud architecture and production delivery. Built automated AWS environments and supported capacity/cost optimization. |
+| **Hubble Golf** — Product Engineering | Delivered the golf product end to end, including mobile application and backend engineering. |
+| **WhiteWater Smartank** — Full Stack / Cloud Development | Developed connected-product workflows on AWS serverless infrastructure, with TypeScript, DynamoDB, React and Flutter. |
+| **Concierge** — Full Stack Engineer | Built web/mobile backend functionality and administrative interfaces using NestJS, TypeScript, React and Next.js. |
+| **DOMIVENDOMO** — Full Stack Developer | Developed serverless business logic and GraphQL operations with AWS Lambda and AppSync, plus Next.js dashboards and tests. |
+| **TapPaw** — Product Builder / Technical Lead | Delivered a mobile product using a Go/PostgreSQL backend and native Swift iOS application. |
+| **Cross-platform social app** — Full Stack Engineer | Worked on a React Native/Expo application and backend services with offline synchronization, notifications, deep links and observability. |
 
-## Get in touch
+### Platform infrastructure and demanding production systems
 
-If you need a senior engineer who can take a project from idea to production, or help make an existing product more reliable, let's talk.
+| Project / role | Contribution |
+| --- | --- |
+| **Mobile communications platform** — Cloud / DevOps Engineer | Built and supported Kubernetes infrastructure, IaC, ingress/TLS and container security using Crossplane, OpenTofu, Traefik and cert-manager. |
+| **Subscription content platform** (confidential client) — Platform Engineer | Worked on GitOps infrastructure, PostgreSQL recovery, workflow automation, deployment reliability and container hardening. |
+| **Cloud and AI infrastructure across SaaS products** | Implemented and supported AWS/Kubernetes environments, CI/CD, networking, IAM, observability, capacity planning, backup/restore and GPU-oriented AI deployments. |
 
-**[Email me](mailto:satsura@gmail.com)** · **[Connect on LinkedIn](https://www.linkedin.com/in/valery-satsura/)** · [Personal blog](https://www.valera.dev/en/blog)
+### Earlier commercial experience
+
+| Project / period | Contribution |
+| --- | --- |
+| **Website-builder SaaS · 2016–2020** | Architected a website/page editor and led a seven-person engineering team. Owned APIs, integrations, release planning, product analytics and A/B testing. |
+| **Building materials e-commerce · 2020** | Led development and product improvements, including ERP/CMS integrations and a QR-based mobile loyalty application. |
+| **Vantage / WhiteWater · 2014–2016** | Product and technical leadership for software serving water parks and amusement parks internationally. |
+| **US client web products · 2012–2014** | Technical lead and project architect for international web applications, including requirements, architecture and delivery. |
+| **Silverjet.nl · 2008–2011** | Project architect and technical lead for a luxury-travel e-commerce platform. Worked on travel catalog, booking journeys and technical delivery. [Product](https://silverjet.nl) |
+| **Custom e-commerce and fulfillment** | Built backend and order-management workflows for an e-commerce business, including processing, CRM and fulfillment integrations. |
+
+Commercial project source code is not published here. Confidential engagements are described at a high level.
+
+## Personal products and public code
+
+| Project | Description |
+| --- | --- |
+| [CITODO](https://citodo.app) | Personal product for collaborative work management. |
+| [UpMatter Network](https://upmatter.net) | Private networking and desktop VPN product designed for users who want to run their own server. |
+| [Klang Player](https://github.com/satsura/klang-player) | Native macOS menu bar music player integrating an Emby library with network speakers. |
+| [Klang Drop](https://github.com/satsura/klang-drop) | Native Swift/macOS app for streaming local files to compatible UPnP/DLNA speakers. |
+| [EMO Server](https://github.com/satsura/emo-server) | Experimental AI integration for a desktop robot, combining speech recognition, language models and voice. |
+
+## Technical skills
+
+| Area | Technologies |
+| --- | --- |
+| **Languages** | Python, TypeScript, JavaScript, Go, PHP, SQL, Bash, Swift |
+| **Backend** | FastAPI, Django, DRF, Flask, Celery, Node.js, NestJS, Laravel, Symfony, REST, GraphQL, gRPC, WebSockets |
+| **Web & mobile** | React, Next.js, Vue, Nuxt, React Native, Expo, Flutter, native iOS |
+| **AI & ML** | OpenAI, Anthropic Claude, Gemini / Vertex AI, LangGraph, LangChain, LlamaIndex, MCP, vLLM, RAG, hybrid search, evaluations, guardrails |
+| **Data engineering** | Apache Airflow, Spark / PySpark, pandas, ETL/ELT, Medallion Architecture, PostgreSQL, TimescaleDB, PostGIS, BigQuery, DuckDB |
+| **Messaging & storage** | Kafka, RabbitMQ, Redis, MongoDB, MySQL, DynamoDB, S3, Qdrant, Pinecone, pgvector, OpenSearch |
+| **Cloud & infrastructure** | AWS (Lambda, ECS, EKS, RDS/Aurora, DynamoDB, Cognito, AppSync, S3, CloudFront), GCP, Docker, Kubernetes, Linux, Terraform, OpenTofu, Crossplane, CDK, Pulumi |
+| **CI/CD & security** | GitHub Actions, GitLab CI/CD, Argo CD, Helm, Traefik, cert-manager, OAuth/OIDC, Keycloak, IAM/RBAC, secrets management, PITR |
+| **Reliability & quality** | OpenTelemetry, Arize Phoenix, LangFuse, Prometheus, Grafana, Loki, Sentry, Trivy, automated testing, incident investigation |
+| **Integrations & payments** | Stripe, Stripe Connect, PayPal, webhooks, Twilio, SendGrid, Google Workspace APIs, n8n, marketplace and CRM APIs |
+| **Product & leadership** | System design, technical discovery, roadmaps, PRDs, acceptance criteria, mentoring, engineering planning, Figma prototypes, product analytics, A/B testing |
+
+## Education & languages
+
+- Bachelor's degree in Applied Mathematics and Programming.
+- English: C1.
+- Russian: native.
+
+## Work with me
+
+I'm open to remote hands-on engineering and architecture roles, technical leadership engagements and scoped product development. I work across the complete delivery lifecycle, from requirements and design to implementation, testing, infrastructure and production operations.
+
+**[Email me](mailto:satsura@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/valery-satsura/)** · [Telegram](https://t.me/vsatsura)
