@@ -6,7 +6,7 @@
 
 **Available for remote engineering contracts** · English C1
 
-[LinkedIn](https://www.linkedin.com/in/valery-satsura/) · [Email](mailto:satsura@gmail.com) · [Telegram](https://t.me/vsatsura) · [Technical notes](https://www.valera.dev/en/blog)
+[LinkedIn](https://www.linkedin.com/in/valery-satsura/) · [Email](mailto:satsura@gmail.com) · [Telegram](https://t.me/vsatsura)
 
 [Experience](#professional-experience-and-projects) · [10 recommendations](#client--professional-recommendations) · [Public projects](#personal-products-and-public-code) · [Technical skills](#technical-skills)
 
